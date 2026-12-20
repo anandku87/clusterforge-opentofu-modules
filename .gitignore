@@ -1,0 +1,16 @@
+# OpenTofu / Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan.txt
+
+# Keep .terraform.lock.hcl committed in root environments/ for reproducible provider hashes.
+
+# Local overrides
+*.override.tf
+*.override.tf.json
+
+# IDE
+.vscode/
+.idea/
